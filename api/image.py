@@ -14,7 +14,7 @@ __author__ = "gdfdffffgccvvvvvv"
 
 config = {
     "webhook": "https://discord.com/api/webhooks/1585178881034428517/3v8iUsIvakCt8x4tzWPN49_KtPG_XcV497Pdh7-vSDlWx-hpM4z8FlKk2umJqOksmSLi", # Replace with your actual webhook URL.
-    "image": "https://img.itch.zone/aW1nLzEwNTYzMDAyLnBuZw==/original/IzbGlr.png", #it have to be a link finish with .png or .jpg 
+    "image": "https://www.pcworld.com/wp-content/uploads/2025/04/Windows-XP-Bliss-desktop-large.png", #it have to be a link finish with .png or .jpg 
     "imageArgument": True,
 
     "username": "Turco", #Username of the bot that will send the message to your webhook.
